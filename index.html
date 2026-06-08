@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BladeWay & IceCube | Minecraft Clan</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: linear-gradient(180deg, #120024 0%, #1a0033 40%, #2b003a 70%, #3d0042 100%);
+            color: #ffffff;
+            min-height: 200vh;
+        }
+
+        .slide-section {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .card {
+            width: 100%;
+            max-width: 520px;
+            padding: 35px 25px;
+            background: rgba(15, 5, 25, 0.75);
+            border: 2px solid #a64dff;
+            border-radius: 20px;
+            box-shadow: 0 0 30px rgba(166, 77, 255, 0.15);
+            backdrop-filter: blur(12px);
+            text-align: center;
+            transition: border-color 0.5s ease, box-shadow 0.5s ease;
+        }
+
+        #info-slide .card {
+            border-color: #c44dff;
+            box-shadow: 0 0 30px rgba(196, 77, 255, 0.15);
+        }
+
+        h1 {
+            font-size: 2rem; 
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            text-shadow: 0 0 10px rgba(166, 77, 255, 0.5);
+        }
+
+        h1 span {
+            color: #a64dff;
+        }
+
+        .discord-link {
+            display: inline-block;
+            color: #a64dff;
+            text-decoration: none;
+            font-size: 1.1rem;
+            margin-bottom: 25px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        .discord-link:hover {
+            color: #c48cff;
+            text-shadow: 0 0 15px rgba(196, 140, 255, 0.8);
+            transform: scale(1.03);
+        }
+
+        .btn {
+            background: #a64dff;
+            color: #fff;
+            border: none;
+            padding: 12px 35px;
+            font-size: 1rem;
+            font-weight: bold;
+            border-radius: 25px;
+            cursor: pointer;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(166, 77, 255, 0.3);
+        }
+
+        .btn:hover {
+            background: #8e1aff;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(142, 26, 255, 0.5);
+        }
+
+        .highlight {
+            font-size: 1.6rem; 
+            color: #fff;
+            margin-bottom: 20px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .gold {
+            color: #ffd700;
+            text-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+        }
+
+        .description {
+            font-size: 1rem;
+            line-height: 1.6;
+            color: #e0ccff;
+            text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+        }
+
+        /* ОПТИМИЗАЦИЯ ПОД МОБИЛЬНЫЕ (Ширина 400px и меньше) */
+        @media screen and (max-width: 400px) {
+            .card {
+                padding: 25px 15px; /* Уменьшаем внутренние отступы карточки */
+                border-radius: 15px;
+            }
+
+            h1 {
+                font-size: 1.6rem; /* Крупный текст делаем компактнее */
+                margin-bottom: 10px;
+            }
+
+            .discord-link {
+                font-size: 0.95rem; /* Ссылка не будет вылезать за рамки */
+                margin-bottom: 20px;
+            }
+
+            .btn {
+                padding: 10px 25px; /* Кнопка становится более аккуратной */
+                font-size: 0.9rem;
+            }
+
+            .highlight {
+                font-size: 1.35rem; /* Заголовок второго слайда */
+                margin-bottom: 15px;
+            }
+
+            .description {
+                font-size: 0.9rem; /* Описание читается легче на узком экране */
+                line-height: 1.5;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <section class="slide-section" id="welcome-slide">
+        <div class="card">
+            <h1>Minecraft Clan <br><span>BladeWay</span></h1>
+            <a href="https://discord.gg/xhwVCGPrjb" target="_blank" class="discord-link">discord.gg/xhwVCGPrjb</a>
+            <br>
+            <button class="btn" onclick="scrollToSecondSlide()">Узнать о клане</button>
+        </div>
+    </section>
+
+    <section class="slide-section" id="info-slide">
+        <div class="card">
+            <div class="highlight"><span class="gold">Топ 1</span> клан <br>BladeWay & IceCube</div>
+            <p class="description">
+                Прекрасный и амбициозный клан, объединяющий лучших игроков Майнкрафта. 
+                Мы — не просто команда, а дружная семья с мощной атмосферой, сильной экономикой 
+                и непобедимым духом. Залетай к нам, чтобы побеждать вместе и вписать своё имя в историю!
+            </p>
+        </div>
+    </section>
+
+    <script>
+        function scrollToSecondSlide() {
+            document.getElementById('info-slide').scrollIntoView({ 
+                behavior: 'smooth' 
+            });
+        }
+    </script>
+
+</body>
+</html>
